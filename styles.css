@@ -1,0 +1,301 @@
+/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Raleway", sans-serif;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.text.active{
+    background-color: rgb(218, 221, 218) !important;
+    transform: scale(1) translateY(-20px) !important;
+}
+
+.Page{
+    width: 100%;
+    height: 100vh;
+    padding: 3% 6%;
+    background-color: #e9f1e7;
+}
+
+.FrameContent {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    gap: 30px;
+}
+
+/* Page1 Styles */
+
+
+#Page1{
+    width: 100%;
+    height: 100vh;
+    padding: 0;
+}
+
+#MainBackground{
+    width: 100%;
+    height: 100%;
+    background-image: url(resource/MainBackground.jpeg);
+    background-position: center;
+    background-size: cover;
+    padding: 40px;
+    
+}
+
+.UpMain{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#language-switcher {
+    width: fit-content;
+    height: fit-content;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(8, 51, 8, 0.451);
+    font-size: clamp(1.3rem, 3vw, 1.5rem);
+    font-weight: 300;
+}
+
+#language-switcher option {
+  background-color: #76a07d;  
+  color: #ffffff;             
+  border: none;
+}
+
+#language-switcher option:focus{
+    color: #5b9665;
+}
+
+#language-switcher:focus {
+  outline: none;
+  box-shadow: none; /* algunos navegadores ponen glow */
+  border: none;
+}
+
+.DownMain{
+    margin: 0;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    place-items: center;
+}
+.Maintext h1{
+    font-size: clamp(3rem, 6vw, 6rem);
+    letter-spacing: 3px;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    width: fit-content;
+    margin-bottom: 1%;
+}
+
+.Maintext p{
+    font-size: clamp(0.5rem, 4vw, 2rem);
+}
+
+.shadow__btn p{
+    font-size: clamp(0.5rem, 3vw, 1rem);
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+.Main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.shadow__btn {
+    height: fit-content;
+    width: fit-content;
+    padding: 15px 20px;
+    border: none;
+    font-size: 17px;
+    border-radius: 7px;
+    text-transform: uppercase;
+    transition: 0.5s;
+    transition-property: box-shadow;
+}
+
+.shadow__btn {
+  background: rgba(8, 51, 8, 0.493);
+  box-shadow: 0 0 25px rgba(8, 51, 8, 0.493);
+}
+
+.shadow__btn:hover {
+  box-shadow: 0 0 5px rgb(8, 51, 8, 0.493),
+              0 0 25px rgb(8, 51, 8, 0.493),
+              0 0 50px rgb(8, 51, 8, 0.493);
+}
+/*Page2 Style*/
+#Page2 .FrameContent .Up {
+    width: 100%;
+    height: 60%;
+    display: flex;
+}
+
+#Page2 .FrameContent .Up .Title,
+#Page2 .FrameContent .Up .Main {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    place-items: center;
+}
+
+#Page2 .FrameContent .Up .Title {
+    z-index: 10;
+    justify-content: center;
+}
+
+#Page2 .FrameContent .Up .Title .botones {
+    display: flex;
+    gap: 30vw;
+}
+
+#Page2 .FrameContent .Up .Title button {
+    background-color: transparent;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+#Page2 .FrameContent .Up .Title button div {
+    width: 100%;
+    height: 100%;
+    background: url(resource/icons/doble-flecha-derecha.png) center/cover no-repeat;
+}
+
+#Page2 .FrameContent .Up .Title button .l {
+    transform: rotateZ(180deg);
+}
+
+#Page2 .FrameContent .Up .Title h1 {
+    font-family: "Raleway", cursive;
+    font-size: clamp(3rem, 6vw, 6rem);
+    text-transform: uppercase;
+    color: #123114;
+}
+
+#Page2 .FrameContent .Up .Title p {
+    font-size: clamp(1rem, 2vw, 4rem);
+    color: #296929;
+    font-weight: 800;
+}
+
+#Page2 .FrameContent .Up .Main {
+    background: url(resource/Img1.jpeg) center/cover;
+    z-index: 0;
+    border: 5px solid #a9c4ab;
+}
+
+#Page2 .FrameContent .Down {
+    width: 100%;
+    height: 40%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2%;
+}
+
+#Page2 .FrameContent .text {
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+    text-align: start;
+    background-color: #fff;
+    transform: translateY(0);
+    transition: background-color .5s, transform .5s;
+}
+
+#Page2 .FrameContent .text h2 {
+    color: rgb(54, 129, 60);
+    font-size: clamp(1.6rem, 2vw, 4rem);
+    text-transform: uppercase;
+    font-family: "Story Script", sans-serif;
+    letter-spacing: 5px;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+#Page2 .FrameContent .text p {
+    font-size: clamp(0.9rem, 1.3vw, 1.3rem);
+    font-weight: 700;
+    color: #1b3d24;
+}
+
+#Page2 .FrameContent .text .dialogs {
+    height: 100%;
+    width: 100%;
+}
+
+.Down .text:nth-child(1) {
+    border-radius: 40px 10px 40px 10px;
+}
+.Down .text:nth-child(2) {
+    border-radius: 20px;
+}
+.Down .text:nth-child(3) {
+    border-radius: 10px 40px 10px 40px;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    #Page2 .FrameContent .Up {
+        width: 100%;
+        height: 30%;
+        display: flex;
+        justify-content: center;
+    }
+#Page2 .FrameContent .Up .Title h1,#Page2 .FrameContent .Up .Title p{
+    font-size: 0;
+}
+    #Page2 .FrameContent .Up .Title,
+    #Page2 .FrameContent .Up .Main {
+        position: absolute;
+        width: 85%;
+        height: 30%;
+    }
+    #Page2 .FrameContent .Up .Title {
+        justify-content: center;
+    }
+    #Page2 .FrameContent .Down {
+        width: 100%;
+        height: 60%;
+        grid-template-columns: 1fr;
+    }
+
+    #Page2 .FrameContent .Up .Title button {
+        background-color: transparent;
+}
+#Page2 .FrameContent .Up .Title .botones {
+    display: flex;
+    gap: 75vw;
+}
+
+/*Page2 Style*/
+
+body{
+    overflow-x: hidden;
+}
+
+
+}
+
+
